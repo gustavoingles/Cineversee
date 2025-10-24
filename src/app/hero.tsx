@@ -17,9 +17,7 @@ export default function Hero({ title, description, imageUrl, trailerUrl }: HeroP
                 layout="fill"
                 objectFit="cover"
                 priority={true}
-                quality={85}
-                height={100}
-                width={80}/>
+                quality={85}/>
                 <div className="heroOverlay"/>
                 <div className="heroContent">
                     <h1>{title}</h1>
